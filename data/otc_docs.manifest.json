@@ -1,31 +1,116 @@
 {
   "schema_version": 1,
-  "section_count": 4714,
+  "section_count": 10900,
   "services": [
     {
       "branch": "main",
-      "last_synced": "2026-05-08T20:57:51Z",
-      "rst_files_seen": 428,
-      "sections_indexed": 1923,
+      "last_synced": "2026-12-07T12:25:11Z",
+      "rst_files_seen": 37,
+      "sections_indexed": 126,
+      "service": "anti-ddos",
+      "upstream_commit": "e3984ffcc6bd92053032e4597e0f033511d784d0"
+    },
+    {
+      "branch": "main",
+      "last_synced": "2026-12-07T12:25:41Z",
+      "rst_files_seen": 137,
+      "sections_indexed": 555,
+      "service": "auto-scaling",
+      "upstream_commit": "08fb05b4fac81501e24232ec25c8feadcf2e5ed4"
+    },
+    {
+      "branch": "main",
+      "last_synced": "2026-12-07T12:23:52Z",
+      "rst_files_seen": 180,
+      "sections_indexed": 739,
+      "service": "cloud-eye",
+      "upstream_commit": "c3de61a410991d3a1f2825ab45529c8210b08c5a"
+    },
+    {
+      "branch": "main",
+      "last_synced": "2026-12-07T12:24:13Z",
+      "rst_files_seen": 75,
+      "sections_indexed": 271,
+      "service": "cloud-trace-service",
+      "upstream_commit": "73c3e450eef25b692f241ab7544389a64323161c"
+    },
+    {
+      "branch": "main",
+      "last_synced": "2026-12-07T12:21:16Z",
+      "rst_files_seen": 436,
+      "sections_indexed": 1978,
       "service": "elastic-cloud-server",
-      "upstream_commit": "07dfb022088924630e0d5eb9a0176b604fcb2177"
+      "upstream_commit": "bb4f5cc57bbed64e0eac0750300d6651eed5664f"
     },
     {
       "branch": "main",
-      "last_synced": "2026-05-08T20:58:53Z",
-      "rst_files_seen": 305,
-      "sections_indexed": 1284,
+      "last_synced": "2026-12-07T12:24:22Z",
+      "rst_files_seen": 116,
+      "sections_indexed": 413,
+      "service": "elastic-ip",
+      "upstream_commit": "87b23e230689ea1673026cdeafcabdd105cac474"
+    },
+    {
+      "branch": "main",
+      "last_synced": "2026-12-07T12:22:02Z",
+      "rst_files_seen": 308,
+      "sections_indexed": 1292,
       "service": "elastic-volume-service",
-      "upstream_commit": "d333036d895183a455c03b97148831665d99d630"
+      "upstream_commit": "59535256aa19801e197cca0b49a017ac8a3232c3"
     },
     {
       "branch": "main",
-      "last_synced": "2026-05-08T21:00:02Z",
-      "rst_files_seen": 326,
-      "sections_indexed": 1507,
+      "last_synced": "2026-12-07T12:25:16Z",
+      "rst_files_seen": 225,
+      "sections_indexed": 769,
+      "service": "image-management-service",
+      "upstream_commit": "6b9b35b7ee43876677875759e657167494e9dd3d"
+    },
+    {
+      "branch": "main",
+      "last_synced": "2026-12-07T12:24:53Z",
+      "rst_files_seen": 166,
+      "sections_indexed": 744,
+      "service": "key-management-service",
+      "upstream_commit": "ef6168c07379fea2c801f4cd7e8396c664e69247"
+    },
+    {
+      "branch": "main",
+      "last_synced": "2026-12-07T12:24:36Z",
+      "rst_files_seen": 147,
+      "sections_indexed": 607,
+      "service": "nat-gateway",
+      "upstream_commit": "7db216231a17718d059eacbab87cdcc61162c14c"
+    },
+    {
+      "branch": "main",
+      "last_synced": "2026-12-07T12:22:33Z",
+      "rst_files_seen": 331,
+      "sections_indexed": 1520,
       "service": "object-storage-service",
-      "upstream_commit": "b9835f85be13fa0f82eefc2440b83beeaf7fcdd4"
+      "upstream_commit": "6beb3bfb2cc55db00ad2ae3dcbe5734cff906896"
+    },
+    {
+      "branch": "main",
+      "last_synced": "2026-12-07T12:23:09Z",
+      "rst_files_seen": 410,
+      "sections_indexed": 1886,
+      "service": "virtual-private-cloud",
+      "upstream_commit": "a5c1b2fd34b65c06c13b1698570c5ab3ed56cdc0"
     }
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "reason": "HTTP 404",
+      "service": "cloud-backup-and-recovery"
+    },
+    {
+      "reason": "HTTP 404",
+      "service": "elastic-load-balancer"
+    },
+    {
+      "reason": "HTTP 404",
+      "service": "identity-and-access-management"
+    }
+  ]
 }
